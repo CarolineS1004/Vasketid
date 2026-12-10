@@ -11,3 +11,26 @@
 .vaskemaskiner {
   width: 40rem;
 }
+
+fieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.form-placeholder input {
+  height: 2rem;
+  width: 20rem;
+}
+
+.form-placeholder textarea {
+  min-height: 200px;
+  min-width: 900px;
+}
+
+.info {
+  grid-row: span 3;
+}
+.button {
+  grid-column: 1;
+  grid-row: 5;
+}
