@@ -72,10 +72,11 @@
 
       <section>
         <h2>Har du et spørgsmål?</h2>
-        <p>Har du tvivl eller spørgsmål, kan du kontakte os direkte via denne kontaktformular. Vi glæder os til at høre fra dig!</p>
       </section>
+
       <section>
-        <form class="form-placeholder" action="./opsamling.html">
+        <form class="form-placeholder" onsubmit="sendt(event)">
+          <p>Har du tvivl eller spørgsmål, kan du kontakte os direkte via denne kontaktformular. Vi glæder os til at høre fra dig!</p>
           <label for="field-Navn">Navn:</label>
           <input type="text" id="field-Navn" name="Navn" />
 
@@ -88,8 +89,9 @@
           <label for="field-besked">Din besked:</label>
           <textarea id="field-besked" name="besked" rows="4"></textarea>
 
-          <button type="submit">Send</button>
+          <button class="send" type="submit">Send</button>
         </form>
+        <p class="tak"></p>
       </section>
 
       <section>
@@ -139,5 +141,6 @@
     </footer>
     <!-- <script src="js/login (1).js"></script> -->
     <script src="js/generel.js"></script>
+    <script src="./js/kontakt.js"></script>
   </body>
 </html>
