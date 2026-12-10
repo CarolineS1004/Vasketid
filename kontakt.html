@@ -71,25 +71,35 @@
         <img class="vaskemaskiner" src="./img/to-vaskemaskiner.png" alt="to vaskemaskiner i hvid, der står op af hinanden" />
       </section>
 
+      <section></section>
+
       <section>
-        <h2>Har du et spørgsmål?</h2>
-        <p>Har du tvivl eller spørgsmål, kan du kontakte os direkte via denne kontaktformular. Vi glæder os til at høre fra dig!</p>
-      </section>
-      <section>
-        <form class="form-placeholder" action="./opsamling.html">
-          <label for="field-Navn">Navn:</label>
-          <input type="text" id="field-Navn" name="Navn" />
+        <form class="form-placeholder" onsubmit="sendt(event)">
+          <fieldset>
+            <legend><h2>Har du et spørgsmål?</h2></legend>
 
-          <label for="field-email">Din email:</label>
-          <input type="email" id="field-email" name="email" />
-
-          <label for="field-phone">Dit tlf:</label>
-          <input type="tel" id="field-phone" name="phone" />
-
-          <label for="field-besked">Din besked:</label>
-          <textarea id="field-besked" name="besked" rows="4"></textarea>
-
-          <button type="submit">Send</button>
+            <p class="info">Har du tvivl eller spørgsmål, kan du kontakte os direkte via denne kontaktformular. <br />Vi glæder os til at høre fra dig! <br /></p>
+            <div>
+              <label for="field-Navn">Navn:</label>
+              <input type="text" id="field-Navn" name="Navn" />
+            </div>
+            <div>
+              <label for="field-email">Din email:</label>
+              <input type="email" id="field-email" name="email" />
+            </div>
+            <div>
+              <label for="field-phone">Dit tlf:</label>
+              <input type="tel" id="field-phone" name="phone" />
+            </div>
+            <div>
+              <label for="field-besked">Din besked:</label>
+              <textarea id="field-besked" name="besked" rows="4"></textarea>
+            </div>
+            <div class="button">
+              <button class="send" type="submit">Send</button>
+              <p class="tak"></p>
+            </div>
+          </fieldset>
         </form>
       </section>
 
@@ -140,5 +150,6 @@
     </footer>
     <script src="js/login (1).js"></script>
     <script src="js/generel.js"></script>
+    <script src="./js/kontakt.js"></script>
   </body>
 </html>
