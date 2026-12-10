@@ -67,12 +67,57 @@
             <p>Ellehammersvej 16, 7100 Vejle</p>
           </div>
         </section>
-        <img src="./img/to-vaskemaskiner.png" alt="to vaskemaskiner i hvid, der står op af hinanden" />
+        <img class="vaskemaskiner" src="./img/to-vaskemaskiner.png" alt="to vaskemaskiner i hvid, der står op af hinanden" />
       </section>
 
       <section>
         <h2>Har du et spørgsmål?</h2>
         <p>Har du tvivl eller spørgsmål, kan du kontakte os direkte via denne kontaktformular. Vi glæder os til at høre fra dig!</p>
+      </section>
+      <section>
+        <form class="form-placeholder" action="./opsamling.html">
+          <label for="field-Navn">Navn:</label>
+          <input type="text" id="field-Navn" name="Navn" />
+
+          <label for="field-email">Din email:</label>
+          <input type="email" id="field-email" name="email" />
+
+          <label for="field-phone">Dit tlf:</label>
+          <input type="tel" id="field-phone" name="phone" />
+
+          <label for="field-besked">Din besked:</label>
+          <textarea id="field-besked" name="besked" rows="4"></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Ofte stillede spørgsmål</h2>
+        <details>
+          <summary>Hvad er åbningstiderne?</summary>
+          <div><p>tekst</p></div>
+        </details>
+
+        <details>
+          <summary>Hvad koster en vask?</summary>
+          <div><p>tekst</p></div>
+        </details>
+
+        <details>
+          <summary>Hvem må bruge jeres vaskemaskiner?</summary>
+          <div><p>tekst</p></div>
+        </details>
+
+        <details>
+          <summary>Hvad hvis en vaskemaskine ikke virker?</summary>
+          <div><p>tekst</p></div>
+        </details>
+
+        <details>
+          <summary>Hvordan starter jeg?</summary>
+          <div><p>Hvordan starter jeg?</p></div>
+        </details>
       </section>
     </main>
     <footer>
