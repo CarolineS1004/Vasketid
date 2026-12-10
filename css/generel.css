@@ -1,0 +1,85 @@
+:root {
+  --color-background: #ebdad0;
+  --color-dark: #394269;
+  --color-cta: #bfb16a;
+  --color-boks: #d1dcf2;
+  --color-header: #aed2ea;
+  --color-light: #ffffff;
+
+  --space-0: 0.5rem;
+  --space-1: 1rem;
+  --space-2: 2rem;
+  --space-3: 3rem;
+  --space-4: 4rem;
+  --space-5: 5rem;
+
+  --border-radius: 10px;
+  --border-stroke: 1px solid var(--color-dark);
+
+  --font-h1: "Newsreader", serif;
+  --font-h2: "DM Sans", sans-serif;
+  --font-h3: "DM Sans", sans-serif;
+  --font-p: "Literata", serif;
+
+  --size-h1: 3rem;
+  --size-h2: 2rem;
+  --size-h3: 1.25rem;
+  --size-p: 1rem;
+}
+
+body {
+  background-color: var(--color-background);
+
+  h1 {
+    font-family: var(--font-h1);
+    font-size: var(--size-h1);
+    color: var(--color-dark);
+  }
+
+  h2 {
+    font-family: var(--font-h2);
+    font-size: var(--size-h2);
+    color: var(--color-dark);
+  }
+
+  h3 {
+    font-family: var(--font-h3);
+    font-size: var(--size-h3);
+    color: var(--color-dark);
+  }
+
+  p {
+    font-family: var(--font-p);
+    font-size: var(--size-p);
+    color: var(--color-dark);
+  }
+
+  .p_hvid {
+    color: var(--color-light);
+    font-size: 1.125rem;
+  }
+  .lille {
+    color: var(--color-light);
+    font-size: 1rem;
+  }
+}
+
+/* Computer ----------------------------------- */
+
+@media (width >= 600px) {
+  :root {
+    --border-stroke: 2px solid var(--color-dark);
+
+    --size-h1: 8rem;
+    --size-h2: 4rem;
+    --size-h3: 2.5rem;
+    --size-p: 2rem;
+
+    .p_hvid {
+      font-size: 2rem;
+    }
+    .lille {
+    }
+    font-size: 1.25rem;
+  }
+}
