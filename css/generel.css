@@ -28,7 +28,9 @@
 }
 
 body {
+  /* Tekst ----------------------------------- */
   background-color: var(--color-background);
+  margin: 0;
 
   h1 {
     font-family: var(--font-h1);
@@ -81,5 +83,73 @@ body {
     .lille {
       font-size: 1.25rem;
     }
+  }
+
+  /* Header ----------------------------------- */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-header);
+    padding: var(--space-0.5);
+  }
+  header img {
+    width: 300px;
+    height: auto;
+  }
+  header ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  header a {
+    text-decoration: none;
+    color: var(--color-dark);
+    font-family: var(--font-p);
+    font-size: var(--size-p);
+    font-weight: 700;
+  }
+
+  header a:hover,
+  header a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 2px;
+  }
+
+  /* Footer ----------------------------------- */
+  footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-dark);
+    padding: var(--space-0.5);
+    gap: var(--space-3);
+  }
+  footer img {
+    width: 300px;
+    height: auto;
+  }
+  footer div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-0.5);
+    margin-right: var(--space-2);
+  }
+  footer section {
+    text-align: center;
+  }
+  footer p {
+    margin: 0;
+  }
+  footer a {
+    text-decoration: none;
+  }
+  footer a:hover {
+    text-decoration: underline;
   }
 }
