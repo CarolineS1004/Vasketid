@@ -28,9 +28,18 @@
 }
 
 body {
-  /* Tekst ----------------------------------- */
   background-color: var(--color-background);
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  main {
+    flex: 1;
+    margin: var(--space-2);
+  }
+
+  /* Tekst ----------------------------------- */
 
   h1 {
     font-family: var(--font-h1);
@@ -58,12 +67,93 @@ body {
 
   .p_hvid {
     color: var(--color-light);
-    font-size: 1.125rem;
+    font-size: 1.5rem;
   }
   .lille {
     color: var(--color-light);
     font-size: 1rem;
   }
+}
+
+/* Header ----------------------------------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-header);
+  padding: var(--space-0.5);
+}
+header img {
+  width: 250px;
+  height: auto;
+}
+.burger {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: var(--color-dark);
+  margin-right: var(--space-1);
+}
+#menu {
+  position: fixed;
+  inset: 80px 0 auto auto;
+  margin: 0;
+  padding: var(--space-2);
+  background-color: var(--color-boks);
+  border: solid 1px var(--color-dark);
+  border-radius: 10px;
+  list-style: none;
+}
+#menu:popover-open {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+header a {
+  text-decoration: none;
+  color: var(--color-dark);
+  font-family: var(--font-h3);
+  font-size: var(--size-h3);
+}
+header a:hover,
+header a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Footer ----------------------------------- */
+footer {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-dark);
+  padding: var(--space-0.5);
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+footer div {
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  margin-top: -3.5rem;
+}
+
+footer img {
+  width: 250px;
+  height: auto;
+}
+footer section {
+  text-align: center;
+}
+.lille {
+  margin-bottom: var(--space-0.5);
+}
+footer a {
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
 }
 
 /* Computer ----------------------------------- */
@@ -72,6 +162,7 @@ body {
   :root {
     --border-stroke: 2px solid var(--color-dark);
 
+    /* Tekst ----------------------------------- */
     --size-h1: 8rem;
     --size-h2: 4rem;
     --size-h3: 2.5rem;
@@ -86,25 +177,27 @@ body {
   }
 
   /* Header ----------------------------------- */
-  header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: var(--color-header);
-    padding: var(--space-0.5);
+  .burger {
+    display: none;
   }
   header img {
     width: 300px;
     height: auto;
   }
-  header ul {
+  #menu,
+  #menu:popover-open {
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-evenly;
+    position: static;
+    width: 100%;
     flex: 1;
     list-style: none;
     margin: 0;
     padding: 0;
+    background: none;
+    border: none;
   }
   header a {
     text-decoration: none;
@@ -124,10 +217,8 @@ body {
   /* Footer ----------------------------------- */
   footer {
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
-    align-items: center;
-    background-color: var(--color-dark);
-    padding: var(--space-0.5);
     gap: var(--space-3);
   }
   footer img {
@@ -139,17 +230,10 @@ body {
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-0.5);
     margin-right: var(--space-2);
+    margin-top: 2rem;
   }
-  footer section {
-    text-align: center;
-  }
+
   footer p {
     margin: 0;
-  }
-  footer a {
-    text-decoration: none;
-  }
-  footer a:hover {
-    text-decoration: underline;
   }
 }
