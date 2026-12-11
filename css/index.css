@@ -1,0 +1,36 @@
+#info-boks {
+  background-color: var(--color-boks);
+  padding: var(--space-1);
+  border-radius: 10px;
+  border: 1px solid var(--color-dark);
+
+  li {
+    font-family: var(--font-p);
+    font-size: var(--size-p);
+    color: var(--color-dark);
+    padding: var(--space-1);
+  }
+}
+
+#login {
+  background-color: var(--color-cta);
+  padding: var(--space-1);
+  border-radius: 10px;
+  border: 1px solid var(--color-dark);
+  color: var(--color-dark);
+  font-family: var(--font-h3);
+  font-size: var(--size-h3);
+  display: flex;
+  flex-direction: row;
+}
+
+/* Computer ----------------------------------- */
+
+@media (width >= 600px) {
+  #info-boks {
+    border: 2px solid var(--color-dark);
+  }
+  #login {
+    border: 2px solid var(--color-dark);
+  }
+}
