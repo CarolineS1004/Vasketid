@@ -17,14 +17,48 @@
   <body>
     <header>
       <img src="./img/logo_mørk.svg" alt="Logo_mørk" />
-      <ul>
+      <button class="burger" popovertarget="menu" aria-label="Åbn menu">☰</button>
+      <ul id="menu" popover>
         <li><a href="index.html">Forside</a></li>
         <li><a href="vejledninger.html">Vejledninger</a></li>
         <li><a href="downloads.html" aria-current="page">Downloads</a></li>
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </header>
-    <main></main>
+    <main>
+      <h1>Downloads</h1>
+      <p>Her kan du finde software downloads til setups og installationsguides.</p>
+      <section class="grid_1-1">
+        <section>
+          <details>
+            <summary>Software</summary>
+            <ul>
+              <li><a href="/links/iChipSetup.exe">iChip setup</a></li>
+              <li><a href="/links/iDataSetup.exe">iData setup</a></li>
+              <li><a href="/links/iDataSetup_uden_DB.exe">iData opdatering</a></li>
+              <li><a href="/links/iTagSetupUpdate.exe">iTag setup</a></li>
+            </ul>
+          </details>
+        </section>
+        <img src="/img/alle_maskiner 1.png" alt="Tre små mørkegrå vaskemaskiner op ad to større lysegrå vaskemaskiner i en vaskekælder" />
+      </section>
+      <section class="grid_1-1">
+        <section>
+          <p>Her kan du finde downloads til briklæsere og kortlæsere.</p>
+          <details>
+            <summary>Drivere</summary>
+            <ul>
+              <li><a href="/links/EP301 CP210x_Universal_Windows_Driver.zip">Briklæser - EP301</a></li>
+              <li><a href="/links/TagWiz-driver.exe">Briklæser - Tagwiz</a></li>
+              <li><a href="/links/iTagDriverSetup.exe">Briklæser (alle typer)</a></li>
+              <li><a href="/links/CardWiz-driver.exe">Kortlæser - Cardwiz</a></li>
+              <li><a href="/links/Cardwiz24-PL23XX-GT.exe">Kortlæser - Cardwiz 2024</a></li>
+            </ul>
+          </details>
+        </section>
+        <img src="/img/Moderne C-Key adgangspanel med touchscreen 1.png" alt="Moderne C-Key adgangspanel med touchscreen" />
+      </section>
+    </main>
     <footer>
       <img src="./img/logo_hvid.svg" alt="Logo_hvid" />
       <div>
