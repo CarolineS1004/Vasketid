@@ -9,14 +9,15 @@ html {
 .details-downloads summary {
   border: 2px var(--color-dark) solid;
   background: var(--color-cta);
-  border-radius: 10px;
+  border-radius: var(--border-radius);
   margin-right: 15rem;
   padding: 1rem;
+  cursor: pointer;
 }
 
 .details-downloads::details-content {
   background: var(--color-boks);
-  border-radius: 10px;
+  border-radius: var(--border-radius);
   margin-right: 15rem;
   border: 0px var(--color-dark) solid;
   height: 0;
@@ -46,4 +47,27 @@ html {
 .a-details {
   text-decoration: none;
   color: var(--color-dark);
+}
+
+.summary-downloads {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+.summary-downloads::after {
+  content: "\25C0";
+}
+
+.details-downloads[open] summary::after {
+  content: "\25BC";
+}
+
+.section-drivere {
+  margin-top: 10rem;
+}
+
+img {
+  height: auto;
+  width: 600px;
 }
