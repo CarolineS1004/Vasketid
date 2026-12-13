@@ -1,0 +1,8 @@
+.vejledning-button {
+  border: 2px var(--color-dark) solid;
+  background: var(--color-cta);
+  border-radius: var(--border-radius);
+  margin-right: 15rem;
+  padding: 1rem;
+  cursor: pointer;
+}
