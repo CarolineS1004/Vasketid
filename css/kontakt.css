@@ -1,5 +1,6 @@
 /*kontakt*/
 
+/* @media (width >= 600px)  */
 .grid_1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -8,9 +9,12 @@
 .kontakt {
   background-color: var(--color-boks);
   margin-right: var(--space-2);
+  margin-top: var(--space-5);
   padding-left: var(--space-2);
   border: var(--border-stroke);
   border-radius: var(--border-radius);
+  width: 50%;
+  height: 65%;
 }
 
 .container {
@@ -25,7 +29,7 @@
 
 .vaskemaskiner {
   display: flex;
-  width: 80%;
+  width: 70%;
   border-radius: var(--border-radius);
   justify-self: center;
 }
@@ -49,7 +53,7 @@ label {
 }
 
 .form-placeholder input {
-  height: 4rem;
+  height: var(--space-3);
   width: 100%;
   font-size: var(--size-p);
   font-family: var(--font-p);
@@ -85,18 +89,23 @@ label {
   padding-top: var(--space-1);
   min-height: var(--space-5);
 }
-.send {
+.cta-hover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-family: var(--font-h3);
   font-size: var(--size-h3);
   padding: var(--space-1);
   color: var(--color-dark);
-  width: 30%;
+  width: 20%;
   background-color: var(--color-cta);
   border: var(--border-stroke);
   border-radius: var(--border-radius);
 }
+
 .tak {
   display: flex;
+  align-self: center;
   margin-left: var(--space-1);
   min-width: 0;
   min-height: var(--space-1);
