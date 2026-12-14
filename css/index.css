@@ -3,6 +3,7 @@
   padding: var(--space-1);
   border-radius: 10px;
   border: 1px solid var(--color-dark);
+  margin-top: var(--space-4);
 
   li {
     font-family: var(--font-p);
@@ -12,6 +13,7 @@
   }
 }
 
+/* Login knap -----------------------------*/
 #login {
   background-color: var(--color-cta);
   padding: var(--space-1);
@@ -20,8 +22,99 @@
   color: var(--color-dark);
   font-family: var(--font-h3);
   font-size: var(--size-h3);
+}
+#login summary {
   display: flex;
   flex-direction: row;
+  align-items: center;
+  gap: var(--space-1);
+  cursor: pointer;
+}
+#login summary::marker {
+  content: none;
+}
+#login summary::after {
+  content: "<";
+  margin-left: auto;
+  transition: transform 0.4s ease;
+}
+#login[open] summary::after {
+  transform: rotate(-90deg);
+}
+.login-ikon {
+  width: 30px;
+  height: auto;
+}
+/* Animation----------------*/
+html {
+  interpolate-size: allow-keywords;
+}
+#login::details-content {
+  height: 0;
+  overflow: hidden;
+  transition:
+    height 0.3s ease,
+    content-visibility 0.3s;
+  transition-behavior: allow-discrete;
+}
+#login[open]::details-content {
+  height: auto;
+}
+
+.open {
+  padding: var(--space-1);
+}
+
+.kunde-knapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-1);
+}
+
+.kunde-knap {
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  border: var(--border-stroke);
+  border-radius: var(--border-radius);
+  padding: var(--space-1);
+  font-family: var(--font-p);
+  font-size: var(--size-p);
+}
+
+.kunde-popover {
+  background-color: var(--color-cta);
+  border: var(--border-stroke);
+  border-radius: var(--border-radius);
+  padding: var(--space-2);
+  width: 80%;
+  max-width: 500px;
+  margin: auto;
+}
+
+.kunde-popover:popover-open {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.luk {
+  background: none;
+  border: var(--border-stroke);
+  border-radius: var(--border-radius);
+  padding: var(--space-0);
+  font-family: var(--font-h3);
+  font-size: var(--size-h3);
+  cursor: pointer;
+  color: var(--color-dark);
+  transition: font-weight 0.3s ease;
+  align-self: flex-end;
+  &:hover {
+    font-weight: 700;
+  }
+}
+
+.kunde-popover::backdrop {
+  background-color: rgb(0 0 0 / 40%);
 }
 
 /* Computer ----------------------------------- */
