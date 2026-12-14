@@ -26,9 +26,9 @@ html {
   height: 0;
   overflow: hidden;
   transition:
-    height 0.8s ease,
-    content-visibility 0.8s allow-discrete,
-    border-width 0s 0.8s;
+    height 0.5s ease,
+    content-visibility 0.5s allow-discrete,
+    border-width 0s 0.5s;
 }
 
 .details-downloads[open]::details-content {
@@ -52,6 +52,9 @@ html {
   color: var(--color-dark);
   font-family: var(--font-p);
   font-size: var(--size-p);
+  display: flex;
+  justify-content: space-between;
+  margin-right: 1rem;
 }
 
 .summary-downloads {
@@ -60,12 +63,17 @@ html {
   justify-content: space-between;
 }
 
-.summary-downloads::after {
-  content: "\25C0";
+summary::marker {
+  content: none;
 }
 
-.details-downloads[open] summary::after {
-  content: "\25BC";
+summary::after {
+  content: "<";
+  transition: transform 0.4s ease;
+}
+
+:open summary::after {
+  transform: rotate(-90deg);
 }
 
 .section-drivere {
@@ -75,4 +83,8 @@ html {
 img {
   height: auto;
   width: 600px;
+}
+
+.download-svg {
+  align-self: center;
 }
