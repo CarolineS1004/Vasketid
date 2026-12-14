@@ -90,3 +90,7 @@ img {
 .download-svg {
   align-self: center;
 }
+
+#ny-fane-svg {
+  transform: translateX(-3px);
+}
