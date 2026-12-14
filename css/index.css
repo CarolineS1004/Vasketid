@@ -1,15 +1,73 @@
-#info-boks {
+/* Layout -----------------------------*/
+#vasketøj {
+  width: 700px;
+  height: auto;
+  display: block;
+  margin-left: -22%;
+  margin-bottom: -40%;
+}
+
+@media (width >= 600px) {
+  .grid-1_2 {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--space-2);
+  }
+  .grid-1_1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2);
+  }
+
+  #vasketøj {
+    width: 130%;
+    transform: translate(150px, -65px);
+    margin-bottom: -45%;
+  }
+}
+
+.info-boks {
   background-color: var(--color-boks);
   padding: var(--space-1);
   border-radius: 10px;
   border: 1px solid var(--color-dark);
   margin-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
 
   li {
     font-family: var(--font-p);
     font-size: var(--size-p);
     color: var(--color-dark);
     padding: var(--space-1);
+  }
+
+  h2 {
+    align-self: center;
+  }
+
+  p {
+    align-self: center;
+  }
+  img {
+    align-self: center;
+    width: 100%;
+    height: auto;
+    margin-bottom: var(--space-2);
+  }
+  #sog {
+    width: 80%;
+    height: auto;
+    display: block;
+    align-self: center;
+  }
+}
+
+@media (width >= 600px) {
+  .info-boks {
+    img {
+      width: 70%;
+    }
   }
 }
 
@@ -89,6 +147,9 @@ html {
   width: 80%;
   max-width: 500px;
   margin: auto;
+  h2 {
+    place-self: center;
+  }
 }
 
 .kunde-popover:popover-open {
