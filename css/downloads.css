@@ -25,6 +25,7 @@ html {
   border: 0px var(--color-dark) solid;
   height: 0;
   overflow: hidden;
+  box-shadow: 8px 11px 4px var(--color-hover);
   transition:
     height 0.5s ease,
     content-visibility 0.5s allow-discrete,
@@ -34,6 +35,7 @@ html {
 .details-downloads[open]::details-content {
   border-width: 2px;
   height: auto;
+  box-shadow: 8px 11px 4px var(--color-hover);
   transition:
     height 0.5s ease-in-out,
     content-visibility 0.5s allow-discrete;
