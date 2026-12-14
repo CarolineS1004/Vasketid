@@ -1,6 +1,7 @@
 :root {
   --color-background: #ebdad0;
   --color-dark: #394269;
+  --color-hover: #39426980;
   --color-cta: #bfb16a;
   --color-boks: #d1dcf2;
   --color-header: #aed2ea;
@@ -33,6 +34,25 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+
+  .cta-hover {
+    box-shadow: 8px 11px 4px var(--color-hover);
+    transition: 0.3s ease-in-out;
+  }
+
+  .cta-hover:hover {
+    cursor: pointer;
+    box-shadow: 8px 11px 4px var(--color-dark);
+  }
+
+  a {
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+  }
+
+  a:hover {
+    font-weight: 700;
+  }
 
   main {
     flex: 1;
