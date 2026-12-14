@@ -167,17 +167,17 @@ footer a:hover {
     --border-stroke: 2px solid var(--color-dark);
 
     /* Tekst ----------------------------------- */
-    --size-h1: 5rem;
-    --size-h2: 2.5rem;
-    --size-h3: 2rem;
-    --size-p: 1.3rem;
+    --size-h1: 4rem;
+    --size-h2: 2rem;
+    --size-h3: 1.5rem;
+    --size-p: 1.2rem;
 
     .p_hvid {
-      font-size: 1.5rem;
+      font-size: 1.3rem;
       font-weight: 600;
     }
     .lille {
-      font-size: 1.25rem;
+      font-size: 1.1rem;
     }
   }
 
@@ -186,7 +186,7 @@ footer a:hover {
     display: none;
   }
   header img {
-    width: 300px;
+    width: 220px;
     height: auto;
   }
   #menu,
@@ -227,7 +227,7 @@ footer a:hover {
     gap: var(--space-3);
   }
   footer img {
-    width: 300px;
+    width: 220px;
     height: auto;
   }
   footer div {
