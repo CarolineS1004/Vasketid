@@ -10,7 +10,7 @@ html {
   border: 2px var(--color-dark) solid;
   background: var(--color-cta);
   border-radius: var(--border-radius);
-  margin-right: 15rem;
+  margin-right: 30%;
   padding: 1rem;
   cursor: pointer;
   font-family: var(--font-h3);
@@ -21,7 +21,7 @@ html {
 .details-downloads::details-content {
   background: var(--color-boks);
   border-radius: var(--border-radius);
-  margin-right: 15rem;
+  margin-right: 30%;
   border: 0px var(--color-dark) solid;
   height: 0;
   overflow: hidden;
