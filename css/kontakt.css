@@ -1,9 +1,14 @@
 /*kontakt*/
 
-/* @media (width >= 600px)  */
 .grid_1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
+}
+@media (width <= 600px) {
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
 }
 
 .kontakt {
@@ -15,6 +20,13 @@
   border-radius: var(--border-radius);
   width: 50%;
   height: 65%;
+}
+@media (width <= 600px) {
+  .kontakt {
+    width: 90%;
+    height: 80%;
+    padding-bottom: var(--space-2);
+  }
 }
 
 .container {
@@ -32,6 +44,13 @@
   width: 70%;
   border-radius: var(--border-radius);
   justify-self: center;
+}
+@media (width <= 600px) {
+  .vaskemaskiner {
+    margin-top: var(--space-3);
+    display: grid;
+    grid-row: 5;
+  }
 }
 
 /*formular*/
