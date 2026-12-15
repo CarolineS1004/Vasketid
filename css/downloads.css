@@ -47,9 +47,6 @@ html {
   list-style: none;
 }
 
-.li-details::marker {
-}
-
 .a-details {
   text-decoration: none;
   color: var(--color-dark);
