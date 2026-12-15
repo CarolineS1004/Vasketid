@@ -102,6 +102,7 @@ header {
   justify-content: space-between;
   background-color: var(--color-header);
   padding: var(--space-0.5);
+  box-shadow: 0px 5px 5px var(--color-hover);
 }
 header img {
   width: 250px;
@@ -150,6 +151,7 @@ footer {
   padding: var(--space-0.5);
   flex-direction: column;
   gap: var(--space-2);
+  box-shadow: 0px -5px 5px var(--color-hover);
 }
 
 footer div {
