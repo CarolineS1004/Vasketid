@@ -18,8 +18,8 @@
   padding-left: var(--space-2);
   border: var(--border-stroke);
   border-radius: var(--border-radius);
-  width: 50%;
-  height: 65%;
+  width: 75%;
+  height: 85%;
 }
 @media (width <= 600px) {
   .kontakt {
