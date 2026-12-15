@@ -103,9 +103,13 @@ img {
   .details-downloads summary {
     align-items: center;
     margin-right: 0;
+    border-width: 1px;
   }
   .details-downloads::details-content {
     margin-right: 0;
+  }
+  .details-downloads[open]::details-content {
+    border-width: 1px;
   }
   .details-downloads {
     margin-bottom: 1rem;
