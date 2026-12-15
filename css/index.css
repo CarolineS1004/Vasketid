@@ -1,6 +1,6 @@
 /* Layout -----------------------------*/
 #vasketøj {
-  width: 700px;
+  width: 520px;
   height: auto;
   display: block;
   margin-left: -22%;
@@ -21,7 +21,7 @@
 
   #vasketøj {
     width: 130%;
-    transform: translate(150px, -65px);
+    transform: translate(-5px, -65px);
     margin-bottom: -45%;
   }
 }
