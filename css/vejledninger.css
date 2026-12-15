@@ -140,3 +140,36 @@ img {
   scale: 0.96;
   border-radius: var(--border-radius);
 }
+
+@media (max-width: 600px) {
+  .vejledning-button {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .details-downloads summary {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .details-downloads::details-content {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .grid1-1 {
+    grid-template-columns: 1fr;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  .billeder {
+    width: 100%;
+    height: auto;
+    scale: 1;
+    margin-top: 1rem;
+  }
+}
